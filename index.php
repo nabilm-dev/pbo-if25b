@@ -1,11 +1,11 @@
 <?php
 
-require('./PropertyConstant.php');
+require('./Jasa.php');
 
-use pbo\marketplace\Produk;
+use Pbo\Marketplace\Jasa;
 
 // Object
-$produk = new Produk();
+$produk = new Jasa();
 $produk->setKode("P0001")
        ->setNama("Laptop")
        ->setHarga(10000000)
